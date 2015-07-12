@@ -1,4 +1,4 @@
-ARVOS System Description
+ARVOS System Description.
 
 Peter Graf, 22 March 2014
 
